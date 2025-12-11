@@ -61,7 +61,7 @@ function advagg_cron($bypass = FALSE) {
   $outdated = ['css' => [], 'js' => []];
   $file_system = \Drupal::service('file_system');
   $cache = \Drupal::cache('advagg');
-  $stale_file_threshold = \Drupal::config('system.performance')->get('stale_file_threshold');
+  $stale_file_threshold = 0;
 
   foreach (['css', 'js'] as $type) {
     $path = $file_system->realpath("public://{$type}/optimized");

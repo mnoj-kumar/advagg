@@ -1,6 +1,6 @@
 {
-  "name": "drupal/advagg",
-  "description": "Improved aggregation of CSS/JS files to speed up page load times.",
+  "name": "manoj/advagg",
+  "description": "Custom (Improved aggregation of CSS/JS files to speed up page load times.)",
   "type": "drupal-module",
   "license": "GPL-2.0-or-later",
   "homepage": "https://drupal.org/project/advagg",
